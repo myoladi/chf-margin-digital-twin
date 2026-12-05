@@ -1,0 +1,8 @@
+chf-margin-digital-twin
+Copyright 2026 Mehmet Yoladi
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The CHF datasets used with this code are not included in this repository. They
+are the digitized OECD/NEA CHF benchmark Phase II subsets released on Zenodo
+(doi:10.5281/zenodo.15691382, CC BY 4.0) and remain under their own license.
